@@ -23,7 +23,7 @@ enableRobotsTXT = false
 [params]
 author = "Otman Benchekroun"
 intro = ""
-description =" Graduate Student in Computer Graphics"
+description =""
 authorimage = "profile2.jpg"
 dateformat = "Jan 2, 2006"
 
@@ -92,10 +92,10 @@ displayrssicon = false
     weight = 300
     url = "/publications/"
 [[menu.main]]
-    name = "posts"
+    name = "CV"
     weight = 5000
-    identifier = "posts"
-    url = "/posts/"
+    identifier = "cv"
+    url = "/resume_summer_2025.pdf"
 [[menu.main]]
     name = "bug board"
     weight = 10000
@@ -113,11 +113,11 @@ displayrssicon = false
     identifier = "publications"
     weight = 300
     url = "/publications/"
-[[menu.header]]
-    name = "posts"
-    weight = 5000
-    identifier = "posts"
-    url = "/posts/"
+[[menu.main]]
+    name = "CV"
+    weight = 1000
+    identifier = "cv"
+    url = "/resume_summer_2025.pdf"
 [[menu.header]]
     name = "bug board"
     weight = 10000
