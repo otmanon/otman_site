@@ -1,5 +1,5 @@
 <li>
-  {{ with .image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+  {{ with .image }}<img src="{{ . | relURL }}" alt="" loading="lazy"{{ if eq $.fit "contain" }} class="whole"{{ end }}>{{ end }}
   <div>
     {{ if .link }}<a class="t" href="{{ .link }}">{{ .title }}</a>{{ else }}<span class="t">{{ .title }}</span>{{ end }}
     {{ with .award }}<span class="award">{{ . }}</span>{{ end }}

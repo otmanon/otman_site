@@ -8,6 +8,7 @@
 #   venue:    where it appeared
 #   award:    optional, e.g. "Best Paper Award"
 #   image:    teaser image, path inside static/
+#   fit:      optional, "contain" shows the whole picture instead of cropping it to fill the box
 #   selected: true to also show it on the home page
 
 - title: "Force-Dual Modes: Subspace Design from Stochastic Forces"
@@ -49,6 +50,7 @@
   authors: "**Otman Benchekroun**, [Jiayi Eris Zhang](https://eriszhang.github.io/), [Siddhartha Chaudhuri](https://www.cse.iitb.ac.in/~sidch/), [Eitan Grinspun](https://www.dgp.toronto.edu/~eitan/), [Yi Zhou](https://zhouyisjtu.github.io/), [Alec Jacobson](https://www.cs.toronto.edu/~jacobson/)"
   venue: "ACM Transactions on Graphics (SIGGRAPH North America 2023)"
   image: "publications/fast_cd/thumb.jpg"
+  fit: "contain"
 
 - title: "Adaptive Merging for Rigid Body Simulation"
   link: "https://eulaliecoevoet.github.io/AdaptiveMerging/"
