@@ -64,6 +64,13 @@ h2, .prose h2, .prose h3 { font: 800 24px var(--head-font); margin: 44px 0 18px;
 .page-title { font: 800 40px/1.1 var(--head-font); margin: 20px 0 24px; }
 .prose img, .prose video { display: inline-block; }
 .more { margin-top: 18px; font-weight: 600; }
+.prose h4 { font: 800 19px var(--head-font); margin: 32px 0 8px; }
+.button {
+  display: inline-block; margin: 8px 0; padding: 8px 16px;
+  border: var(--outline); box-shadow: 4px 4px 0 var(--ink);
+  background: var(--accent); color: #fff; font-weight: 600; text-decoration: none;
+}
+.button:hover { box-shadow: 2px 2px 0 var(--ink); transform: translate(2px, 2px); }
 
 /* --- Publications -------------------------------------------------- */
 .pubs { list-style: none; padding: 0; margin: 0; display: grid; gap: 22px; }

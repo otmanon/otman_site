@@ -16,7 +16,8 @@ keywords = "research, computer graphics, physics-based design, simulation, anima
 # Links shown under your name. Delete a line to hide it.
 email = "otmanben@mit.edu"
 github = "otmanon"
-twitter = "egotman"
+twitter = "otmanbench"
+linkedin = "https://www.linkedin.com/in/otman-benchekroun-8887aa273/"
 cv = "resume_summer_2025.pdf"
 
 # Top menu. Lower weight = further left.
@@ -34,7 +35,7 @@ cv = "resume_summer_2025.pdf"
   weight = 3
 [[menu.main]]
   name = "thesis"
-  url = "/thesis.pdf"
+  url = "/thesis/"
   weight = 4
 [[menu.main]]
   name = "bug board"
