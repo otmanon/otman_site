@@ -33,6 +33,10 @@ cv = "resume_summer_2025.pdf"
   url = "/resume_summer_2025.pdf"
   weight = 3
 [[menu.main]]
+  name = "thesis"
+  url = "/thesis.pdf"
+  weight = 4
+[[menu.main]]
   name = "bug board"
   url = "/bug_board/"
   weight = 5
