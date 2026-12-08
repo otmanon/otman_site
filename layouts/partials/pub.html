@@ -1,0 +1,9 @@
+<li>
+  {{ with .image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+  <div>
+    {{ if .link }}<a class="t" href="{{ .link }}">{{ .title }}</a>{{ else }}<span class="t">{{ .title }}</span>{{ end }}
+    {{ with .award }}<span class="award">{{ . }}</span>{{ end }}
+    <span class="au">{{ .authors | markdownify }}</span>
+    <span class="v">{{ .venue }}</span>
+  </div>
+</li>

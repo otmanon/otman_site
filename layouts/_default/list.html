@@ -1,8 +1,7 @@
-{{ partial "menu.html" . }}
-
-{{ partial "header.html" . }}
-
-{{ partial "li.html" . }}
-
-
-{{ partial "footer.html" . }}
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+<section class="prose">{{ .Content }}</section>
+<ul class="post-list">
+{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+</ul>
+{{ end }}

@@ -11,18 +11,19 @@ footer = true
 header = true
 +++
 
-Hello! I'm a fourth year PhD student in Computer Graphics at the [University of Toronto](https://www.utoronto.ca/), 
-supervised by  [Prof. Eitan Grinspun](https://www.dgp.toronto.edu/~eitan/). I work in all sorts of physical simulations, from rigid body mechanics to fluid dynamics. I am particularly interested in methods for interacting with and controlling such simulations, with the goal of helping users build, design and create within the bounds of physical constraints for applications in animation, robotics and engineering.
+Hello! I'm a postdoc in the [Algorithmic Design Group](https://adg.csail.mit.edu/) at MIT, working with Prof. [Mina Konaković Luković](https://people.csail.mit.edu/mina/).
+I'm interested in **physics-based design**, and in particular in methods for interacting with and controlling physical simulations to help users build, design and create within the bounds of physical constraints for applications in animation, robotics and engineering.
+
+Previously, I did my PhD in Computer Graphics at the [University of Toronto](https://www.utoronto.ca/), supervised by [Prof. Eitan Grinspun](https://www.dgp.toronto.edu/~eitan/), where I worked on all sorts of physical simulations, from rigid body mechanics to fluid dynamics.
 <!-- All objects around us move according to the laws of physics. Throughout history, humans have built an affinity for leveraging these laws to accomplish impressive artistic and engineering feats. 
 Unfortunately, physics can be challenging to model computationally, limiting its use in interactive virtual environments. Concessions have to be made in terms of how to correctly simplify these equations of motion and make them amenable to human interaction. My research aims to find the right way to make high fidelity simulations tractable while at the same time designing intuitive user-interaction interfaces for such physical environments. -->
 
 <!-- As a result, concessions usually have to be made to build virtual tools and worlds we can interact with, usually replacing much of the underlying physical laws with human-designed app-varying heuristics.
  -->
 
-I received my Master's degree at the University of Toronto, where I was co-supervised by Profs [Eitan Grinspun](https://www.dgp.toronto.edu/~eitan/) and [Alec Jacobson](http://www.cs.toronto.edu/~jacobson/).
+I also received my Master's degree at the University of Toronto, where I was co-supervised by Profs [Eitan Grinspun](https://www.dgp.toronto.edu/~eitan/) and [Alec Jacobson](http://www.cs.toronto.edu/~jacobson/).
 Before that I received my Bachelor's degree in Electrical Engineering at [McGill University](https://www.mcgill.ca/), where I worked with Profs. [Brett Meyer](https://www.mcgill.ca/engineering/brett-h-meyer), [Derek Nowrouzezahrai](https://www.cim.mcgill.ca/~derek/) and [Paul Kry](https://www.cs.mcgill.ca/~kry/).
 
-**I am currently looking for postdoctoral research opportunities. If you think I would be a good fit for your industry or academic group, please send me an e-mail!**
 
 
 <!-- ### What Do I Like to Work on and Why?

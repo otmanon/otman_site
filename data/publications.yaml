@@ -1,0 +1,57 @@
+# Publications, newest first. Shown on the Publications page,
+# and on the home page when `selected: true`.
+#
+# To add a paper, copy one block below and change it.
+#   title:    paper title
+#   link:     project page or arXiv (leave "" if none yet)
+#   authors:  Markdown is fine, **bold** your name, [Name](url) for links
+#   venue:    where it appeared
+#   award:    optional, e.g. "Best Paper Award"
+#   image:    teaser image, path inside static/
+#   selected: true to also show it on the home page
+
+- title: "Force-Dual Modes: Subspace Design from Stochastic Forces"
+  link: ""
+  authors: "**Otman Benchekroun**, Eitan Grinspun, Maurizio M. Chiaramonte, Philip Allen Etter"
+  venue: "ACM Transactions on Graphics (SIGGRAPH Asia 2025)"
+  image: "publications/force_dual_modes/thumb.jpg"
+  selected: true
+
+- title: "Shape Space Spectra"
+  link: "https://arxiv.org/abs/2408.10099"
+  authors: "Yue Chang, **Otman Benchekroun**, Maurizio M. Chiaramonte, Peter Yichen Chen, Eitan Grinspun"
+  venue: "ACM Transactions on Graphics (SIGGRAPH North America 2025)"
+  award: "Best Paper Award"
+  image: "publications/shape_space_spectra/thumb.jpg"
+  selected: true
+
+- title: "Fast Subspace Simulation with a Temporal Aware Basis"
+  link: "https://arxiv.org/abs/2502.05339"
+  authors: "Siyuan Chen, Yixin Chen, Jonathan Panuelos, **Otman Benchekroun**, Yue Chang, Eitan Grinspun, Zhecheng Wang"
+  venue: "ACM Transactions on Graphics (SIGGRAPH North America 2025)"
+  image: "publications/dmd_paper/thumb.jpg"
+
+- title: "Actuators A La Mode: Modal Actuations for Soft Body Locomotion"
+  link: "https://arxiv.org/abs/2405.18609"
+  authors: "**Otman Benchekroun**, Kaixiang Xie, Hsueh-Ti Derek Liu, Eitan Grinspun, Sheldon Andrews, Victor Zordan"
+  venue: "SIGGRAPH Asia 2024"
+  image: "publications/actuators_a_la_mode/thumb.jpg"
+  selected: true
+
+- title: "Subspace Mixed Finite Elements for Real-Time Heterogeneous Elastodynamics"
+  link: "https://www.dgp.toronto.edu/projects/subspace-mfem/"
+  authors: "**Otman Benchekroun**\\*, [Ty Trusty](https://www.dgp.toronto.edu/~trusty/)\\*, Eitan Grinspun, Danny M. Kaufman, David I.W. Levin"
+  venue: "SIGGRAPH Asia 2023"
+  image: "publications/subspace_mfem/thumb.jpg"
+
+- title: "Fast Complementary Dynamics via Skinning Eigenmodes"
+  link: "https://www.dgp.toronto.edu/projects/fast_complementary_dynamics_site/"
+  authors: "**Otman Benchekroun**, [Jiayi Eris Zhang](https://eriszhang.github.io/), [Siddhartha Chaudhuri](https://www.cse.iitb.ac.in/~sidch/), [Eitan Grinspun](https://www.dgp.toronto.edu/~eitan/), [Yi Zhou](https://zhouyisjtu.github.io/), [Alec Jacobson](https://www.cs.toronto.edu/~jacobson/)"
+  venue: "ACM Transactions on Graphics (SIGGRAPH North America 2023)"
+  image: "publications/fast_cd/thumb.jpg"
+
+- title: "Adaptive Merging for Rigid Body Simulation"
+  link: "https://eulaliecoevoet.github.io/AdaptiveMerging/"
+  authors: "[Eulalie Coevoet](https://eulaliecoevoet.com/), **Otman Benchekroun**, [Paul G. Kry](https://www.cs.mcgill.ca/~kry/)"
+  venue: "ACM Transactions on Graphics (SIGGRAPH North America 2020)"
+  image: "publications/adaptive_merging/thumb.jpg"

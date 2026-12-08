@@ -1,125 +1,38 @@
-## Basic Configuration
-
-baseurl = "https://otman.ca"
-builddrafts = true
-canonifyurls = true
+baseURL = "https://otman.ca/"
 languageCode = "en-US"
-
-contentdir = "content"
-layoutdir = "layouts"
-publishdir = "public"
-
-author = "Otman Benchekroun"
 title = "Otman Benchekroun"
-
-theme = ["hugo-goa", "hugo-shortcode-gallery"]
-
-## Hugo Built-in Features
-disqusShortname = "" #""https-shenoybr-github-io-hugo-goa-demo" # Comment out to disable Disqus.
-googleAnalytics = "XYZ"
+buildDrafts = false
 enableRobotsTXT = false
+disableKinds = ["taxonomy", "term", "RSS"]
 
-## Site Settings
 [params]
 author = "Otman Benchekroun"
-intro = ""
-description =""
-authorimage = "profile2.jpg"
-dateformat = "Jan 2, 2006"
+role = "Postdoctoral Researcher · MIT CSAIL"
+photo = "img/profile_square.jpg"
+mascot = "bingby_2.png"
+description = "Otman Benchekroun, postdoctoral researcher at MIT working on physics-based design."
+keywords = "research, computer graphics, physics-based design, simulation, animation, geometry"
 
-## Site Meta Settings
-[params.meta]
-description = "Otman Benchekroun"
-keywords = "research, computer graphics, animation, geometry"
-
-## Social Accounts
-[params.social]
+# Links shown under your name. Delete a line to hide it.
+email = "otmanben@mit.edu"
 github = "otmanon"
-#instagram = "<username>"
-#xing = "<username>"
-#linkedin = "<username>"
 twitter = "egotman"
-#facebook = "<username>"
-#google = "<username>"
-#googlescholar = "<account_id>"
-#stackoverflow = "<username>"
-#lastfm = "<username>"
-#goodreads = "<username>"
-#gitlab = "<username>"
-#bitbucket = "<username>"
-#fivehundredpx = "<username>"
-#flickr = "<username>"
-#foursquare = "<username>"
-#hackernews = "<username>"
-#kickstarter = "<username>"
-#patreon = "<username>"
-#pintrest = "<username>"
-#steam = "<username>"
-#reddit = "<username>"
-#snapchat = "<username>"
-#youtube = "<channelid>"
-#keybase = "<username>"
-#twitch = "<username>"
-#soundcloud = "<username>"
-#tumblr = "<username>"
-#strava = "<username>"
-#skype = "<username>"
-#telegram = "<username>"
-#whatsapp = "<username>"
-#buymeacoffee = "<username>"
-#kaggle = "<username>"
-email = "otman.benchekroun@mail.utoronto.ca"
-#pgp = "<key_fingerprint>"
+cv = "resume_summer_2025.pdf"
 
-## Extras
-[params.extra]
-copyright = ""
-poweredby = false
-highlightjs = false
-socialmarkup = false
-toc = false
-displayrssicon = false
-
-## Main Menu
+# Top menu. Lower weight = further left.
 [[menu.main]]
-    name = "home"
-    identifier = "home"
-    weight = 1
-    url = "/"
+  name = "home"
+  url = "/"
+  weight = 1
 [[menu.main]]
-    name = "publications"
-    identifier = "publications"
-    weight = 300
-    url = "/publications/"
+  name = "publications"
+  url = "/publications/"
+  weight = 2
 [[menu.main]]
-    name = "CV"
-    weight = 5000
-    identifier = "cv"
-    url = "/resume_summer_2025.pdf"
+  name = "CV"
+  url = "/resume_summer_2025.pdf"
+  weight = 3
 [[menu.main]]
-    name = "bug board"
-    weight = 10000
-    identifier = "bug_board"
-    url = "/bug_board/"
-
-
-[[menu.header]]
-    name = "home"
-    identifier = "home"
-    weight = 100
-    url = "//"
-[[menu.header]]
-    name = "publications"
-    identifier = "publications"
-    weight = 300
-    url = "/publications/"
-[[menu.main]]
-    name = "CV"
-    weight = 1000
-    identifier = "cv"
-    url = "/resume_summer_2025.pdf"
-[[menu.header]]
-    name = "bug board"
-    weight = 10000
-    identifier = "bug_board"
-    url = "/bug_board/"
+  name = "bug board"
+  url = "/bug_board/"
+  weight = 5

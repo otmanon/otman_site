@@ -1,24 +1,26 @@
-
-{{ partial "header.html" . }}
-
-
-{{ partial "menu.html" . }}
-
-{{ partial "avatar.html" . }}
-
-<!--{{ partial "content.html" . }}-->
-
-{{ partial "info.html" . }}
-
-
-{{ partial "social.html" . }}
-
-{{ partial "about_main.html" . }}
-
-
-
-
-
-
-
-{{ partial "footer.html" . }}
+{{ define "main" }}
+<header class="hero">
+  <div class="photo-wrap">
+    <img class="photo" src="{{ site.Params.photo | relURL }}" alt="{{ site.Params.author }}">
+    <img class="bingby" src="{{ site.Params.mascot | relURL }}" alt="">
+  </div>
+  <div class="intro">
+    <h1>{{ site.Params.author }}</h1>
+    <p class="role">{{ site.Params.role }}</p>
+    <p class="contact">
+      {{ with site.Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+      {{ with site.Params.github }}<a href="https://github.com/{{ . }}">GitHub</a>{{ end }}
+      {{ with site.Params.twitter }}<a href="https://twitter.com/{{ . }}">Twitter</a>{{ end }}
+      {{ with site.Params.cv }}<a href="{{ . | relURL }}">CV</a>{{ end }}
+    </p>
+  </div>
+</header>
+<section class="prose">
+{{ .Content }}
+</section>
+<h2>Selected publications</h2>
+<ul class="pubs">
+{{ range where site.Data.publications "selected" true }}{{ partial "pub.html" . }}{{ end }}
+</ul>
+<p class="more"><a href="{{ "/publications/" | relURL }}">All publications &rarr;</a></p>
+{{ end }}

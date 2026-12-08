@@ -7,5 +7,5 @@
 
 
 <center>
-<img src="{{ .Site.BaseURL }}/{{ .Get "src" }}" type="{{ .Get "type" }}"  width="{{ .Get "width" }}" height="{{ .Get "height"}}" >
+<img src="{{ .Get "src" | relURL }}" type="{{ .Get "type" }}"  width="{{ .Get "width" }}" height="{{ .Get "height"}}" >
 </center>

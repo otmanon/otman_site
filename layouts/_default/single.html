@@ -1,18 +1,6 @@
-
-{{ partial "header.html" . }}
-
-{{ partial "menu.html" . }}
-
-{{ partial "content.html" . }}
-
-
-
-{{ if ne .Params.showcomments false }}
-
-{{ template "_internal/disqus.html" . }}
-
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+<section class="prose">
+{{ .Content }}
+</section>
 {{ end }}
-
-
-{{ partial "footer.html" . }}
-

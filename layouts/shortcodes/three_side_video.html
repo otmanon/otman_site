@@ -1,12 +1,12 @@
 <div>
 <video class="video-shortcode" preload="{{ .Get "preload" }}" width=32%  controls style="float:left;margin-right:2%">
-	<source src="{{ .Site.BaseURL }}/{{ .Get "src1" }}" type="{{ .Get "type" }}">
+	<source src="{{ .Get "src1" | relURL }}" type="{{ .Get "type" }}">
   </video>
   <video class="video-shortcode" preload="{{ .Get "preload" }}" width=32% controls style="float:left;margin-right:2%">
-	<source src="{{ .Site.BaseURL }}/{{ .Get "src2" }}" type="{{ .Get "type" }}"></video>
+	<source src="{{ .Get "src2" | relURL }}" type="{{ .Get "type" }}"></video>
 </video>
 <video class="video-shortcode" preload="{{ .Get "preload" }}" width=32% controls >
-<source src="{{ .Site.BaseURL }}/{{ .Get "src3" }}" type="{{ .Get "type" }}"></video>
+<source src="{{ .Get "src3" | relURL }}" type="{{ .Get "type" }}"></video>
 <br>
 <br>
 </div>

@@ -1,0 +1,7 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+{{ with .Content }}<section class="prose">{{ . }}</section>{{ end }}
+<ul class="pubs">
+{{ range site.Data.publications }}{{ partial "pub.html" . }}{{ end }}
+</ul>
+{{ end }}

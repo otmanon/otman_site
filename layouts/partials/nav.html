@@ -1,0 +1,9 @@
+<nav class="nav">
+  <a class="brand" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+  <span class="links">
+  {{ $current := . }}
+  {{ range site.Menus.main }}
+    <a href="{{ .URL | relURL }}"{{ if or ($current.IsMenuCurrent "main" .) (eq ($current.RelPermalink) (.URL | relURL)) }} class="active"{{ end }}>{{ .Name }}</a>
+  {{ end }}
+  </span>
+</nav>

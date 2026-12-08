@@ -1,1 +1,4 @@
 public/*
+.tools/
+incoming/
+.hugo_build.lock
