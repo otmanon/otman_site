@@ -18,7 +18,7 @@ email = "otmanben@mit.edu"
 github = "otmanon"
 twitter = "otmanbench"
 linkedin = "https://www.linkedin.com/in/otman-benchekroun-8887aa273/"
-cv = "resume_summer_2025.pdf"
+cv = "Benchekroun_CV.pdf"
 
 # Top menu. Lower weight = further left.
 [[menu.main]]
@@ -31,7 +31,7 @@ cv = "resume_summer_2025.pdf"
   weight = 2
 [[menu.main]]
   name = "CV"
-  url = "/resume_summer_2025.pdf"
+  url = "/Benchekroun_CV.pdf"
   weight = 3
 [[menu.main]]
   name = "thesis"

@@ -5,8 +5,8 @@
   --bg: #ffffff;
   --ink: #111111;          /* text and outlines */
   --muted: #555555;        /* authors, venues, small text */
-  --accent: #009a57;       /* Bingby green: links, shadows, badges */
-  --link: #00874c;
+  --accent: #6b2148;       /* eggplant maroon: links, shadows, badges */
+  --link: #6b2148;
   --outline: 2px solid var(--ink);
   --body-font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --head-font: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
