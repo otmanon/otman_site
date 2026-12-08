@@ -12,7 +12,7 @@ header = true
 +++
 
 Hello! I'm a postdoc in the [Algorithmic Design Group](https://adg.csail.mit.edu/) at MIT, working with Prof. [Mina Konaković Luković](https://people.csail.mit.edu/mina/).
-I'm interested in **physics-based design**, and in methods that make rapid interaction and creation possible with physical constraints for applications in animation, robotics, and engineering.
+I'm interested in **physics-based design**, and in methods that make fast interaction and creation possible with physical constraints for applications in animation, robotics, and engineering.
 
 Previously, I did my PhD in Computer Graphics at the [University of Toronto](https://www.utoronto.ca/), supervised by [Prof. Eitan Grinspun](https://www.dgp.toronto.edu/~eitan/), where I worked on all sorts of physical simulations, from rigid body mechanics to fluid dynamics.
 <!-- All objects around us move according to the laws of physics. Throughout history, humans have built an affinity for leveraging these laws to accomplish impressive artistic and engineering feats. 
