@@ -52,6 +52,6 @@
 
 - title: "Adaptive Merging for Rigid Body Simulation"
   link: "https://eulaliecoevoet.github.io/AdaptiveMerging/"
-  authors: "[Eulalie Coevoet](https://eulaliecoevoet.com/), **Otman Benchekroun**, [Paul G. Kry](https://www.cs.mcgill.ca/~kry/)"
+  authors: "[Eulalie Coevoet](https://www.eulaliecoevoet.com/), **Otman Benchekroun**, [Paul G. Kry](https://www.cs.mcgill.ca/~kry/)"
   venue: "ACM Transactions on Graphics (SIGGRAPH North America 2020)"
   image: "publications/adaptive_merging/thumb.jpg"
