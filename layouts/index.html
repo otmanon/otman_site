@@ -11,7 +11,6 @@
       {{ with site.Params.github }}<a href="https://github.com/{{ . }}">GitHub</a>{{ end }}
       {{ with site.Params.twitter }}<a href="https://x.com/{{ . }}">Twitter</a>{{ end }}
       {{ with site.Params.linkedin }}<a href="{{ . }}">LinkedIn</a>{{ end }}
-      {{ with site.Params.cv }}<a href="{{ . | relURL }}">CV</a>{{ end }}
     </p>
     {{ with site.Params.email_spelled }}<p class="email-hint" hidden aria-live="polite"></p>{{ end }}
   </div>
