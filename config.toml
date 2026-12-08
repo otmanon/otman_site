@@ -14,7 +14,9 @@ description = "Otman Benchekroun, postdoctoral researcher at MIT working on phys
 keywords = "research, computer graphics, physics-based design, simulation, animation, geometry"
 
 # Links shown under your name. Delete a line to hide it.
-email = "otmanben@mit.edu"
+# Email is never written out on the site. Visitors click "Email" and see it
+# spelled out (otmanben at mit dot edu), as text that can't be selected or copied.
+email_spelled = ["otmanben", "mit", "edu"]
 github = "otmanon"
 twitter = "otmanbench"
 linkedin = "https://www.linkedin.com/in/otman-benchekroun-8887aa273/"

@@ -103,3 +103,16 @@ footer img { width: 34px; }
   h1 { font-size: 40px; }
   .pubs li { grid-template-columns: 1fr; gap: 10px; }
 }
+
+/* --- Email (revealed on click, not selectable) -------------------- */
+.email-btn {
+  font: inherit; font-weight: 600; color: var(--link);
+  background: none; border: 0; padding: 0; cursor: pointer;
+}
+.email-btn { text-decoration: underline; text-underline-offset: inherit; }
+.email-hint {
+  margin: .6em 0 0; padding: 6px 10px; display: inline-block;
+  border: var(--outline); background: #fff;
+  user-select: none; -webkit-user-select: none;
+}
+.email-hint[hidden] { display: none; }

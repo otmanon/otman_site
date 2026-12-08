@@ -7,12 +7,13 @@
     <h1>{{ site.Params.author }}</h1>
     <p class="role">{{ site.Params.role }}</p>
     <p class="contact">
-      {{ with site.Params.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+      {{ with site.Params.email_spelled }}<button type="button" class="email-btn" aria-expanded="false" data-e="{{ . | jsonify | base64Encode }}">Email</button>{{ end }}
       {{ with site.Params.github }}<a href="https://github.com/{{ . }}">GitHub</a>{{ end }}
       {{ with site.Params.twitter }}<a href="https://x.com/{{ . }}">Twitter</a>{{ end }}
       {{ with site.Params.linkedin }}<a href="{{ . }}">LinkedIn</a>{{ end }}
       {{ with site.Params.cv }}<a href="{{ . | relURL }}">CV</a>{{ end }}
     </p>
+    {{ with site.Params.email_spelled }}<p class="email-hint" hidden aria-live="polite"></p>{{ end }}
   </div>
 </header>
 <section class="prose">
@@ -23,4 +24,21 @@
 {{ range where site.Data.publications "selected" true }}{{ partial "pub.html" . }}{{ end }}
 </ul>
 <p class="more"><a href="{{ "/publications/" | relURL }}">All publications &rarr;</a></p>
+<script>
+(function () {
+  var b = document.querySelector(".email-btn"), h = document.querySelector(".email-hint");
+  if (!b || !h) return;
+  b.addEventListener("click", function () {
+    if (!h.textContent) {
+      var p = JSON.parse(atob(b.dataset.e));
+      h.textContent = p[0] + " at " + p.slice(1).join(" dot ");
+    }
+    h.hidden = !h.hidden;
+    b.setAttribute("aria-expanded", String(!h.hidden));
+  });
+  ["copy", "cut", "contextmenu", "dragstart"].forEach(function (ev) {
+    h.addEventListener(ev, function (e) { e.preventDefault(); });
+  });
+})();
+</script>
 {{ end }}
